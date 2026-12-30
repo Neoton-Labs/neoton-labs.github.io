@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anchor — Stay Grounded, Achieve Your Goals | Neoton Labs</title>
+  <meta name="description" content="Anchor by Neoton Labs is a private, on-device Android focus timer, app blocker, and notification freezer built to help you finish your daily goals." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1114;
+      --surface: #121c21;
+      --surface-alt: #192429;
+      --ink: #eff6f4;
+      --muted: #9eb2b8;
+      --mint: #4ce0b3;
+      --mint-bright: #7cf0c7;
+      --mint-soft: rgba(76, 224, 179, 0.14);
+      --border: #2a3b42;
+      --amber: #f4b97a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 50% -10%, #172b30 0%, var(--bg) 52%);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: var(--mint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 40px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+    .brand:hover { text-decoration: none; }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); text-decoration: none; }
+    .hero {
+      text-align: center;
+      padding: 24px 0 48px;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      margin: 0 auto 24px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(124, 240, 199, 0.16);
+      display: block;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--mint-soft);
+      color: var(--mint-bright);
+      border: 1px solid rgba(76, 224, 179, 0.25);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin: 0 auto 16px;
+      max-width: 720px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--mint);
+      color: #071a15;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .privacy-banner {
+      margin-top: 28px;
+      background: linear-gradient(135deg, rgba(20, 56, 50, 0.85), rgba(18, 28, 33, 0.95));
+      border: 1px solid rgba(76, 224, 179, 0.28);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .privacy-banner h2 {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+    }
+    .privacy-banner p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 560px;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2.6A9.4 9.4 0 1 1 2.69 10.69" stroke="#4ce0b3" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="7.25" r="1.75" stroke="#eff6f4" stroke-width="1.5"/>
+          <path d="M8.8 11.0H15.2M12 9.2V16.8M7.0 13.7C7.6 16.7 9.9 17.3 12 17.3C14.1 17.3 16.4 16.7 17.0 13.7" stroke="#eff6f4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Neoton Labs</span>
+      </a>
+      <div class="nav-links">
+        <a href="./anchor/privacy-policy.html">Privacy Policy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.neotonlabs.anchor">Google Play</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <svg class="app-icon" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anchor app icon">
+        <defs>
+          <linearGradient id="bg" x1="54" y1="0" x2="54" y2="108" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#192429"/>
+            <stop offset="100%" stop-color="#0b1114"/>
+          </linearGradient>
+          <linearGradient id="arc" x1="76" y1="72" x2="36" y2="28" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7cf0c7"/>
+            <stop offset="52%" stop-color="#3ccba0"/>
+            <stop offset="100%" stop-color="#1f9d7a"/>
+          </linearGradient>
+        </defs>
+        <rect width="108" height="108" fill="url(#bg)"/>
+        <circle cx="54" cy="54" r="34" fill="#121c21" stroke="#2a3b42" stroke-width="6.5"/>
+        <path d="M54 20A34 34 0 1 1 20.33 49.27" fill="none" stroke="url(#arc)" stroke-width="6.5" stroke-linecap="round"/>
+        <circle cx="54" cy="38.5" r="5.3" fill="none" stroke="#f4faf7" stroke-width="4.8"/>
+        <path d="M42.5 50.8H65.5M54 44.2V71.5M36 60.2C37.9 71.5 46.5 73.5 54 73.5C61.5 73.5 70.1 71.5 72 60.2" fill="none" stroke="#f4faf7" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="pill">Anchor for Android &middot; 100% On-Device</div>
+      <h1>Stay anchored to the goals that matter.</h1>
+      <p>
+        Anchor is a calm, distraction-free focus timer for Android. Block distracting apps,
+        freeze noisy notifications during sessions, and track your daily momentum—without accounts,
+        ads, or cloud tracking.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.neotonlabs.anchor">Get Anchor on Google Play</a>
+        <a class="btn btn-secondary" href="./anchor/privacy-policy.html">Privacy Policy &amp; Data Safety</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Anchor features">
+      <article class="card">
+        <h3>Full-Screen Focus Timer</h3>
+        <p>Immersive portrait and landscape desk-clock timer that keeps your screen awake while you work and tracks every minute mastered.</p>
+      </article>
+      <article class="card">
+        <h3>App Blocking</h3>
+        <p>Choose distracting apps to keep closed while a timer runs. Calls, Home, and Settings always remain accessible.</p>
+      </article>
+      <article class="card">
+        <h3>Freeze Notifications</h3>
+        <p>Quietly snooze alerts from selected apps during active focus sessions and receive them cleanly when your timer finishes.</p>
+      </article>
+      <article class="card">
+        <h3>Insights &amp; Streaks</h3>
+        <p>Visualize 7-day and 30-day focus rhythms, goals achieved, time mastered, and daily reminders—all computed locally on your phone.</p>
+      </article>
+    </section>
+
+    <section class="privacy-banner">
+      <div>
+        <h2>Private by design. Zero data collected.</h2>
+        <p>
+          Anchor doesn’t even request internet access. Your profile name, daily goals, and session
+          history stay strictly on your Android device.
+        </p>
+      </div>
+      <a class="btn btn-secondary" href="./anchor/privacy-policy.html">Read Privacy Policy</a>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Neoton Labs &middot; Anchor (<code>com.neotonlabs.anchor</code>)</span>
+      <a href="./anchor/privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
